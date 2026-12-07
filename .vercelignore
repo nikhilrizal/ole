@@ -1,0 +1,17 @@
+.git/
+.vercel/
+.vercel-cli/
+.agents/
+.npm-cache/
+node_modules/
+.next/
+out/
+coverage/
+.screenshots/
+.idea/
+.vscode/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example

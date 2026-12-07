@@ -1,0 +1,585 @@
+[
+  {
+    "slug": "2-bhk-flat-near-mg-road",
+    "kind": "rent",
+    "kindLabel": "Rent",
+    "title": "2 BHK flat near MG Road",
+    "place": "Gangtok, Sikkim",
+    "priceLabel": "₹18,000",
+    "priceUnit": "/ month",
+    "author": "Rinchen D.",
+    "initials": "RD",
+    "postedLabel": "2h ago",
+    "description": "Bright two-bedroom flat within walking distance of MG Road. Semi-furnished with a practical kitchen, covered parking, and a quiet balcony.",
+    "facts": [
+      {
+        "label": "Bedrooms",
+        "value": "2 BHK"
+      },
+      {
+        "label": "Furnishing",
+        "value": "Semi-furnished"
+      },
+      {
+        "label": "Deposit",
+        "value": "₹36,000"
+      },
+      {
+        "label": "Available",
+        "value": "15 Dec 2026"
+      }
+    ],
+    "photo": {
+      "url": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+      "alt": "Bedroom with a double bed"
+    }
+  },
+  {
+    "slug": "mountain-bike-good-condition",
+    "kind": "sell",
+    "kindLabel": "Buy & Sell",
+    "title": "Mountain bike — good condition",
+    "place": "Gangtok, Sikkim",
+    "priceLabel": "₹12,000",
+    "author": "Pema Bhutia",
+    "initials": "PB",
+    "postedLabel": "3h ago",
+    "description": "Well-maintained 21-speed mountain bike. Recently serviced, new brake pads, and ready for Sikkim roads.",
+    "facts": [
+      {
+        "label": "Condition",
+        "value": "Used — good"
+      },
+      {
+        "label": "Gears",
+        "value": "21-speed"
+      },
+      {
+        "label": "Includes",
+        "value": "Helmet"
+      }
+    ],
+    "photo": {
+      "url": "https://images.unsplash.com/photo-1485965120184-e220f721d03e",
+      "alt": "Bicycle outdoors"
+    }
+  },
+  {
+    "slug": "sunrise-cafe",
+    "kind": "business",
+    "kindLabel": "Business",
+    "title": "Sunrise Cafe",
+    "place": "MG Road, Gangtok",
+    "meta": "Open · Closes 10 PM",
+    "author": "Sunrise Cafe",
+    "initials": "SC",
+    "postedLabel": "4h ago",
+    "description": "A small neighbourhood cafe serving breakfast, local bakes, and coffee. Dine-in and takeaway available.",
+    "facts": [
+      {
+        "label": "Hours",
+        "value": "8 AM – 10 PM"
+      },
+      {
+        "label": "Seating",
+        "value": "Indoor + balcony"
+      },
+      {
+        "label": "Payments",
+        "value": "Cash, UPI"
+      }
+    ],
+    "photo": {
+      "url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb",
+      "alt": "Café interior"
+    }
+  },
+  {
+    "slug": "cozy-homestay-in-lachung",
+    "kind": "stay",
+    "kindLabel": "Stay",
+    "title": "Cozy homestay in Lachung",
+    "place": "Lachung, North Sikkim",
+    "priceLabel": "₹2,000",
+    "priceUnit": "/ night",
+    "author": "Tashi Lepcha",
+    "initials": "TL",
+    "postedLabel": "5h ago",
+    "description": "Family-run homestay with warm rooms, home-cooked meals, and mountain views. Ideal for a quiet night before heading further north.",
+    "facts": [
+      {
+        "label": "Rooms",
+        "value": "3"
+      },
+      {
+        "label": "Guests",
+        "value": "Up to 8"
+      },
+      {
+        "label": "Meals",
+        "value": "Available"
+      },
+      {
+        "label": "Check-in",
+        "value": "12 PM"
+      }
+    ],
+    "photo": {
+      "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8",
+      "alt": "Wooden house among trees"
+    }
+  },
+  {
+    "slug": "cook-for-hotel-gangtok",
+    "kind": "job",
+    "kindLabel": "Job",
+    "title": "Cook for a hotel in Gangtok",
+    "place": "Gangtok, Sikkim",
+    "priceLabel": "₹25,000 – ₹30,000",
+    "priceUnit": "/ month",
+    "author": "Hotel Kanchen",
+    "initials": "HK",
+    "postedLabel": "6h ago",
+    "description": "Hiring an experienced cook for a small hotel kitchen. Day shift, meals provided, and a supportive team.",
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Full time"
+      },
+      {
+        "label": "Shift",
+        "value": "Day"
+      },
+      {
+        "label": "Experience",
+        "value": "2+ years"
+      },
+      {
+        "label": "Vacancies",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "slug": "1-bhk-in-tadong",
+    "kind": "rent",
+    "kindLabel": "Rent",
+    "title": "1 BHK in Tadong",
+    "place": "Tadong, Gangtok",
+    "priceLabel": "₹12,000",
+    "priceUnit": "/ month",
+    "author": "Nima Sherpa",
+    "initials": "NS",
+    "postedLabel": "8h ago",
+    "description": "Compact one-bedroom home close to shops and transport. Good water supply and a separate entrance.",
+    "facts": [
+      {
+        "label": "Bedrooms",
+        "value": "1 BHK"
+      },
+      {
+        "label": "Furnishing",
+        "value": "Unfurnished"
+      },
+      {
+        "label": "Deposit",
+        "value": "₹24,000"
+      },
+      {
+        "label": "Available",
+        "value": "Now"
+      }
+    ]
+  },
+  {
+    "slug": "pelling-homestay",
+    "kind": "stay",
+    "kindLabel": "Stay",
+    "title": "Pelling homestay with valley view",
+    "place": "Pelling, West Sikkim",
+    "priceLabel": "₹1,800",
+    "priceUnit": "/ night",
+    "author": "Dawa Bhutia",
+    "initials": "DB",
+    "postedLabel": "10h ago",
+    "description": "Simple, clean rooms with a shared dining area and a wide valley view. Hosts can help arrange local taxis.",
+    "facts": [
+      {
+        "label": "Rooms",
+        "value": "2"
+      },
+      {
+        "label": "Guests",
+        "value": "Up to 5"
+      },
+      {
+        "label": "Meals",
+        "value": "On request"
+      },
+      {
+        "label": "Check-in",
+        "value": "11 AM"
+      }
+    ]
+  },
+  {
+    "slug": "housekeeping-namchi",
+    "kind": "job",
+    "kindLabel": "Job",
+    "title": "Housekeeping staff in Namchi",
+    "place": "Namchi, South Sikkim",
+    "priceLabel": "₹18,000",
+    "priceUnit": "/ month",
+    "author": "Namchi Guest House",
+    "initials": "NG",
+    "postedLabel": "12h ago",
+    "description": "Looking for reliable housekeeping staff for a small guest house. Training provided; local candidates preferred.",
+    "facts": [
+      {
+        "label": "Type",
+        "value": "Full time"
+      },
+      {
+        "label": "Shift",
+        "value": "Day"
+      },
+      {
+        "label": "Experience",
+        "value": "Not required"
+      },
+      {
+        "label": "Vacancies",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "slug": "nh-10-blocked-near-singtam",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "NH-10 blocked near Singtam",
+    "place": "Singtam, East Sikkim",
+    "author": "Pema Bhutia",
+    "initials": "PB",
+    "postedLabel": "2h ago",
+    "expiresLabel": "Expires in 2 days",
+    "description": "A landslide is blocking one lane on NH-10 near Singtam. Traffic is moving slowly. Use the Rangpo route if possible. We will update when it clears.",
+    "facts": [],
+    "tags": ["landslide"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429",
+        "alt": "Road winding through a mountain landscape"
+      },
+      {
+        "url": "/brand/Winding hill road blocked by rockfall-2.png",
+        "alt": "Illustration of a hill road blocked by a rockfall"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1500534623283-312aade485b7",
+        "alt": "Mountain slopes under low clouds"
+      }
+    ],
+    "social": {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/olesikkim/",
+      "handle": "olesikkim"
+    },
+    "sample": true
+  },
+  {
+    "slug": "heavy-snowfall-on-the-lachung-road",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Heavy snowfall on the Lachung road",
+    "place": "Lachung, North Sikkim",
+    "author": "Tashi Lepcha",
+    "initials": "TL",
+    "postedLabel": "5h ago",
+    "expiresLabel": "Expires in 1 day",
+    "description": "Fresh snowfall is making the Lachung road slippery. Drive slowly and carry chains if you are heading north.",
+    "facts": [],
+    "tags": ["snow"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+        "alt": "Snow-covered mountain road at dusk"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "tree-fallen-near-dikchu",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Tree fallen near Dikchu",
+    "place": "Dikchu, East Sikkim",
+    "author": "Rina Pradhan",
+    "initials": "RP",
+    "postedLabel": "7h ago",
+    "expiresLabel": "Expires in 3 days",
+    "description": "A tree has fallen on the road near Dikchu. Clearing is in progress; expect a short delay.",
+    "facts": [],
+    "tags": ["tree-fall"],
+    "sample": true
+  },
+  {
+    "slug": "road-construction-at-rangpo",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Road construction at Rangpo",
+    "place": "Rangpo, East Sikkim",
+    "author": "Arjun Khati",
+    "initials": "AK",
+    "postedLabel": "1 day ago",
+    "expiresLabel": "Expires in 5 days",
+    "description": "Ongoing road work near Rangpo. Expect slow movement for the next few days and follow the diversion signs.",
+    "facts": [],
+    "tags": ["construction"],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1504307651254-35680f356dff",
+        "alt": "Road construction with cones and machinery"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "route-slippery-near-mangan",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Route slippery near Mangan",
+    "place": "Mangan, North Sikkim",
+    "author": "Dawa Bhutia",
+    "initials": "DB",
+    "postedLabel": "3h ago",
+    "expiresLabel": "Expires in 2 days",
+    "description": "The road is slippery after overnight rain, and fallen debris is partially blocking the route near Mangan. Drive slowly.",
+    "facts": [],
+    "tags": ["blocked"],
+    "sample": true
+  },
+  {
+    "slug": "traffic-slow-on-nh-10",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Traffic movement slow on NH-10",
+    "place": "Singtam, East Sikkim",
+    "author": "Karma Dorjee",
+    "initials": "KD",
+    "postedLabel": "6h ago",
+    "expiresLabel": "Expires in 4 days",
+    "description": "Ongoing road widening work near Singtam is causing slow traffic movement, especially during peak hours. Expect delays of 20-30 minutes. Please plan your travel accordingly and use alternate routes if possible.",
+    "facts": [],
+    "tags": ["construction"],
+    "social": {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/olesikkim/",
+      "handle": "olesikkim"
+    },
+    "sample": true
+  },
+  {
+    "slug": "old-landslide-cleared-near-singtam",
+    "kind": "road",
+    "kindLabel": "Road Update",
+    "title": "Landslide cleared near Singtam",
+    "place": "Singtam, East Sikkim",
+    "author": "Pema Bhutia",
+    "initials": "PB",
+    "postedLabel": "2 days ago",
+    "expiresLabel": "Expired 1 day ago",
+    "description": "The earlier landslide near Singtam has been cleared and both lanes are open again.",
+    "facts": [],
+    "tags": ["landslide"],
+    "status": "expired",
+    "sample": true
+  },
+  {
+    "slug": "momo-offer-at-a-local-kitchen",
+    "kind": "offer",
+    "kindLabel": "Local Offer",
+    "title": "Momo offer at a local kitchen",
+    "place": "MG Road, Gangtok",
+    "author": "Sunrise Cafe",
+    "initials": "SC",
+    "postedLabel": "3h ago",
+    "expiresLabel": "Expires in 14 days",
+    "description": "The kitchen is running a two-for-one momo offer this evening. Mention OLE when ordering.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "/brand/Sikkim Momos Local Offer Diorama-1.png",
+        "alt": "Illustration of a box of momos with a discount tag"
+      }
+    ],
+    "social": {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/olesikkim/",
+      "handle": "olesikkim"
+    },
+    "sample": true
+  },
+  {
+    "slug": "winter-clothing-sale-in-tadong",
+    "kind": "offer",
+    "kindLabel": "Local Offer",
+    "title": "Winter clothing sale in Tadong",
+    "place": "Tadong, Gangtok",
+    "author": "Nima Sherpa",
+    "initials": "NS",
+    "postedLabel": "8h ago",
+    "expiresLabel": "Expires in 10 days",
+    "description": "A local shop is clearing its winter stock this week. Jackets, gloves, and warm layers are available while stock lasts.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1445205170230-053b83016050",
+        "alt": "Clothing on racks in a shop"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "new-cafe-opening-in-lal-bazaar",
+    "kind": "offer",
+    "kindLabel": "Local Offer",
+    "title": "New cafe opening in Lal Bazaar",
+    "place": "Lal Bazaar, Gangtok",
+    "author": "Kanchen Cafe",
+    "initials": "KC",
+    "postedLabel": "1 day ago",
+    "expiresLabel": "Expires in 14 days",
+    "description": "A new neighbourhood cafe is opening this weekend with a free filter coffee for the first fifty visitors each day.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb",
+        "alt": "Cafe interior with tables and warm lighting"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "slug": "free-delivery-this-weekend",
+    "kind": "offer",
+    "kindLabel": "Local Offer",
+    "title": "Free delivery this weekend",
+    "place": "Gangtok, Sikkim",
+    "author": "Pema Bhutia",
+    "initials": "PB",
+    "postedLabel": "10h ago",
+    "expiresLabel": "Expires in 4 days",
+    "description": "A local store is offering free home delivery on orders this weekend. Call the shop to check the area covered.",
+    "facts": [],
+    "sample": true
+  },
+  {
+    "slug": "old-school-dj-night-in-gangtok",
+    "kind": "event",
+    "kindLabel": "Event",
+    "title": "Old-school DJ night in Gangtok",
+    "place": "MG Road, Gangtok",
+    "author": "The Loft",
+    "initials": "TL",
+    "postedLabel": "1 day ago",
+    "expiresLabel": "Expires after the event",
+    "description": "An old-school DJ night with local selectors. Doors open at 7 PM; the music starts at 8 PM.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "/brand/Pastel Bike and Music Diorama-3.png",
+        "alt": "Illustration of a bike and music scene"
+      }
+    ],
+    "event": {
+      "topic": "Music & Party",
+      "startsAt": "2026-12-12T19:00:00+05:30",
+      "endsAt": "2026-12-12T23:00:00+05:30",
+      "venue": "The Loft, MG Road"
+    },
+    "social": {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/olesikkim/",
+      "handle": "olesikkim"
+    },
+    "sample": true
+  },
+  {
+    "slug": "sunday-morning-running-club",
+    "kind": "event",
+    "kindLabel": "Event",
+    "title": "Sunday morning running club",
+    "place": "Gangtok, Sikkim",
+    "author": "Ridge Runners",
+    "initials": "RR",
+    "postedLabel": "2 days ago",
+    "expiresLabel": "Expires after the event",
+    "description": "A relaxed Sunday run for all paces. Meet at the stadium gate at 6:15 AM; the run starts at 6:30 AM.",
+    "facts": [],
+    "event": {
+      "topic": "Sports",
+      "startsAt": "2026-12-13T06:30:00+05:30",
+      "endsAt": "2026-12-13T08:00:00+05:30",
+      "venue": "Paljor Stadium gate"
+    },
+    "sample": true
+  },
+  {
+    "slug": "community-cleanup-in-ravangla",
+    "kind": "event",
+    "kindLabel": "Event",
+    "title": "Community cleanup in Ravangla",
+    "place": "Ravangla, South Sikkim",
+    "author": "Ravangla Youth Group",
+    "initials": "RY",
+    "postedLabel": "4h ago",
+    "expiresLabel": "Expires after the event",
+    "description": "A morning cleanup around the market and viewing point. Gloves and bags will be provided; bring a water bottle.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1500534623283-312aade485b7",
+        "alt": "Mountain landscape with clouds"
+      }
+    ],
+    "event": {
+      "topic": "Community",
+      "startsAt": "2026-12-20T09:00:00+05:30",
+      "endsAt": "2026-12-20T12:00:00+05:30",
+      "venue": "Ravangla market"
+    },
+    "sample": true
+  },
+  {
+    "slug": "winter-market-in-namchi",
+    "kind": "event",
+    "kindLabel": "Event",
+    "title": "Winter market in Namchi",
+    "place": "Namchi, South Sikkim",
+    "author": "Namchi Bazaar Collective",
+    "initials": "NB",
+    "postedLabel": "1 day ago",
+    "expiresLabel": "Expires after the event",
+    "description": "A one-day winter market with local food, crafts, and music. Entry is free.",
+    "facts": [],
+    "photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+        "alt": "Mountain town in winter"
+      }
+    ],
+    "event": {
+      "topic": "Markets",
+      "startsAt": "2026-12-27T10:00:00+05:30",
+      "endsAt": "2026-12-27T17:00:00+05:30",
+      "venue": "Namchi main bazaar"
+    },
+    "social": {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/olesikkim/",
+      "handle": "olesikkim"
+    },
+    "sample": true
+  }
+]

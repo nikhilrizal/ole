@@ -1,0 +1,357 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #ffffff;
+  --color-surface: #ffffff;
+  --color-peach: #ffe5d0;
+  --color-peach-soft: #fff0e5;
+  --color-brand: #f05b0f;
+  --color-brand-strong: #e94b0b;
+  --color-brand-soft: #ffd0ae;
+  --color-blue: #dcebff;
+  --color-blue-soft: #bbd7fa;
+  --color-ink: #241719;
+  --color-muted: #766b68;
+  --color-line: #f2e4da;
+  --color-success: #23845b;
+  --color-warning: #b87516;
+  --color-error: #c43d32;
+
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1rem;
+  --radius-panel: 1.5rem;
+  --radius-hero: 2rem;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 4px 20px rgba(36, 23, 25, 0.06);
+  --shadow-lift: 0 16px 40px rgba(36, 23, 25, 0.1);
+}
+
+/* Device mode follows OS changes directly, including before hydration. */
+:root {
+  color-scheme: light;
+  --night-page: #000000;
+  --night-surface: #101010;
+  --night-ink: #faf4ef;
+  --night-muted: #c6b9b0;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-brand-soft);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+}
+
+@layer base {
+  @media (forced-colors: none) {
+    @supports selector(::-webkit-scrollbar) {
+      ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+
+      ::-webkit-scrollbar-track,
+      ::-webkit-scrollbar-corner {
+        background: transparent;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        border: 2px solid transparent;
+        border-radius: 999px;
+        background: color-mix(in srgb, var(--color-muted) 78%, transparent) padding-box;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background-color: var(--color-muted);
+      }
+    }
+
+    @supports not selector(::-webkit-scrollbar) {
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--color-muted) transparent;
+      }
+    }
+  }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility page-shell {
+  margin-inline: auto;
+  max-width: 1280px;
+  padding-inline: 1rem;
+
+  @media (min-width: 640px) {
+    padding-inline: 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding-inline: 2rem;
+  }
+}
+
+.hero-art {
+  mask-image: linear-gradient(to bottom, transparent, black 18%);
+}
+
+@media (width < 640px) {
+  .hero-art {
+    mask-image: linear-gradient(to right, transparent, black 24%);
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-art {
+    mask-image: linear-gradient(to right, transparent 11%, black 37%, black 83%, transparent);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-art {
+    mask-image: linear-gradient(
+      to right,
+      transparent 20%,
+      rgb(0 0 0 / 0.25) 30%,
+      black 49%,
+      black 76%,
+      rgb(0 0 0 / 0.35) 87%,
+      transparent 94%
+    );
+  }
+}
+
+@media (min-width: 1500px) {
+  .home-hero::before {
+    content: "";
+    position: absolute;
+    inset: -16px;
+    background: url("/brand/marketplace-banner.png") center / cover no-repeat;
+    filter: blur(24px);
+    opacity: 0.12;
+    mask-image: linear-gradient(to right, black, transparent 34%, transparent 65%, black);
+    pointer-events: none;
+  }
+}
+
+.auth-cloud {
+  mask-image: radial-gradient(ellipse 51% 55% at center, black 56%, transparent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .auth-backdrop {
+    animation: auth-backdrop-fade 1.8s ease-out both;
+  }
+
+  .auth-cloud {
+    left: 0;
+    right: auto;
+    animation: auth-cloud-drift var(--cloud-duration) linear var(--cloud-delay) infinite;
+  }
+
+  #pause-auth-clouds:checked ~ .auth-backdrop .auth-cloud {
+    animation-play-state: paused;
+  }
+
+  .home-intro {
+    animation: home-intro-fallback 3.1s step-end forwards;
+  }
+
+  .hero-enter {
+    animation: hero-enter 320ms ease-out 1.65s both;
+  }
+}
+
+@keyframes auth-backdrop-fade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes auth-cloud-drift {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0.65;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Reveal the page if the client animation cannot start. */
+@keyframes home-intro-fallback {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* The route marker also themes the shared header on event detail URLs. */
+.site-shell:has([data-events-theme]) {
+  --color-page: #0d0b17;
+  --color-surface: #1c1829;
+  --color-peach: #2d263d;
+  --color-peach-soft: #241e33;
+  --color-brand: #a855f7;
+  --color-brand-strong: #e879f9;
+  --color-brand-soft: #51316a;
+  --color-ink: #f8f7fc;
+  --color-muted: #a8a5b5;
+  --color-line: #2d263d;
+
+  min-height: 100dvh;
+  color-scheme: dark;
+  color: var(--color-ink);
+  background: radial-gradient(ellipse at 50% 0%, #1c142b 0%, transparent 38rem), var(--color-page);
+
+  .app-header-bar {
+    background-color: #151220;
+  }
+
+  .app-header-create {
+    color: var(--color-ink);
+  }
+}
+
+.site-shell:has([data-explore]) {
+  height: 100dvh;
+  overflow: hidden;
+}
+.site-shell:has([data-explore]) > div:last-child {
+  min-height: 0;
+}
+.site-shell:has([data-explore]) .app-header-bar {
+  max-width: 42rem;
+  border: 0;
+  background: transparent;
+}
+
+.event-type-filters[data-overlay] {
+  position: absolute;
+  inset: 100% 0 auto;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(to bottom, var(--color-page), transparent);
+}
+
+
+.event-type-filters[data-overlay] a {
+  color: white;
+  border-color: rgb(255 255 255 / 30%);
+  background: rgb(12 10 19 / 60%);
+  backdrop-filter: blur(8px);
+}
+
+.event-type-filters[data-overlay] a[aria-current="page"] {
+  border-color: var(--color-brand-strong);
+  background: color-mix(in srgb, var(--color-brand-soft) 85%, transparent);
+}
+
+:root {
+  --dark-page: var(--night-page);
+  --dark-surface: var(--night-surface);
+  --dark-ink: var(--night-ink);
+  --dark-muted: var(--night-muted);
+  --dark-line: #303030;
+  --dark-brand: #b84710;
+  --dark-brand-strong: #ff9c63;
+  --dark-brand-soft: #603725;
+  --dark-peach: #413026;
+  --dark-peach-soft: #30251f;
+  --dark-blue: #243446;
+  --dark-blue-soft: #30465c;
+  --dark-success: #83d7aa;
+  --dark-warning: #edbd6b;
+  --dark-error: #ff9c92;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-page: var(--dark-page);
+  --color-surface: var(--dark-surface);
+  --color-ink: var(--dark-ink);
+  --color-muted: var(--dark-muted);
+  --color-line: var(--dark-line);
+  --color-brand: var(--dark-brand);
+  --color-brand-strong: var(--dark-brand-strong);
+  --color-brand-soft: var(--dark-brand-soft);
+  --color-peach: var(--dark-peach);
+  --color-peach-soft: var(--dark-peach-soft);
+  --color-blue: var(--dark-blue);
+  --color-blue-soft: var(--dark-blue-soft);
+  --color-success: var(--dark-success);
+  --color-warning: var(--dark-warning);
+  --color-error: var(--dark-error);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    color-scheme: dark;
+    --color-page: var(--dark-page);
+    --color-surface: var(--dark-surface);
+    --color-ink: var(--dark-ink);
+    --color-muted: var(--dark-muted);
+    --color-line: var(--dark-line);
+    --color-brand: var(--dark-brand);
+    --color-brand-strong: var(--dark-brand-strong);
+    --color-brand-soft: var(--dark-brand-soft);
+    --color-peach: var(--dark-peach);
+    --color-peach-soft: var(--dark-peach-soft);
+    --color-blue: var(--dark-blue);
+    --color-blue-soft: var(--dark-blue-soft);
+    --color-success: var(--dark-success);
+    --color-warning: var(--dark-warning);
+    --color-error: var(--dark-error);
+  }
+}
